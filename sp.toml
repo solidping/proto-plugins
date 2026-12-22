@@ -3,7 +3,7 @@ name = "sp"
 type = "cli"
 
 [resolve]
-git-url = "https://github.com/fclairamb/solidping"
+git-url = "https://github.com/solidping/solidping"
 version-pattern = "^v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
 
 [platform.linux]
@@ -22,8 +22,8 @@ exe-path = "sp.exe"
 checksum-file = "sp-checksums.txt"
 
 [install]
-download-url = "https://github.com/fclairamb/solidping/releases/download/v{version}/{download_file}"
-checksum-url = "https://github.com/fclairamb/solidping/releases/download/v{version}/{checksum_file}"
+download-url = "https://github.com/solidping/solidping/releases/download/v{version}/{download_file}"
+checksum-url = "https://github.com/solidping/solidping/releases/download/v{version}/{checksum_file}"
 
 [install.arch]
 x86_64 = "amd64"
